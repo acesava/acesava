@@ -1,7 +1,7 @@
 {
   "title": "Combined Account Contribution topography",
   "startDate": "2018-06-01",
-  "endDate": "2026-12-24",
+  "endDate": "2026-12-25",
   "totalContributions": 8474,
   "sources": [
     {
@@ -15,7 +15,7 @@
       "type": "github",
       "account": "acesava",
       "startDate": "2026-06-01",
-      "endDate": "2026-12-24",
+      "endDate": "2026-12-25",
       "totalContributions": 1759
     }
   ],
@@ -7479,6 +7479,10 @@
     },
     {
       "date": "2026-12-24",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-25",
       "contributionCount": 0
     }
   ]
